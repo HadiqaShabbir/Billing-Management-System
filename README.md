@@ -5,22 +5,24 @@ A desktop billing application for small stores and businesses. It manages produc
 ## Screenshots
 
 ### Main interface
-![Main interface](screenshots/home-page.PNG)
 
-### Purchase entry
-![Purchase entry](screenshots/purchase-entry.PNG)
+<img src="screenshots/home-page.PNG" alt="Main interface" width="700">
 
-### Receipt
-![Receipt](screenshots/receipt.PNG)
+### Purchase entry and receipt
+
+| Purchase entry | Receipt |
+|---|---|
+| <img src="screenshots/purchase-entry.PNG" alt="Purchase entry" width="380"> | <img src="screenshots/receipt.PNG" alt="Receipt" width="380"> |
 
 ### Product management
 
 | Add product | Update price | Delete product |
 |---|---|---|
-| ![Add product](screenshots/add-product.PNG) | ![Update price](screenshots/update-price.PNG) | ![Delete product](screenshots/delete-product.PNG) |
+| <img src="screenshots/add-product.PNG" alt="Add product" width="250"> | <img src="screenshots/update-price.PNG" alt="Update price" width="250"> | <img src="screenshots/delete-product.PNG" alt="Delete product" width="250"> |
 
 ### Input validation
-![Validation error](screenshots/validation-error.PNG)
+
+<img src="screenshots/validation-error.PNG" alt="Validation error" width="380">
 
 ## About this project
 
