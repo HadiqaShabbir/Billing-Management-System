@@ -20,10 +20,6 @@ A desktop billing application for small stores and businesses. It manages produc
 |---|---|---|
 | <img src="screenshots/add-product.PNG" alt="Add product" width="250"> | <img src="screenshots/update-price.PNG" alt="Update price" width="250"> | <img src="screenshots/delete-product.PNG" alt="Delete product" width="250"> |
 
-### Input validation
-
-<img src="screenshots/validation-error.PNG" alt="Validation error" width="380">
-
 ## About this project
 
 The goal was to automate everyday billing work: keeping a product catalogue, recording what each customer buys, and producing a clear receipt with the right total. The app has a three-panel interface (purchase details, product management and receipt), so every task is available on one screen.
